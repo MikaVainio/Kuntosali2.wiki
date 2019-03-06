@@ -20,7 +20,7 @@ class Luokka
     }
    set
    {
-     muuttuja1 = arvo;
+     muuttuja1 = value;
    }
  }
 }
