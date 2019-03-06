@@ -10,19 +10,19 @@ Saantimääreillä (Accessibility level) vaikutetaan siihen, missä kohdassa ohj
 # Kenttien suojaaminen
 ```
 class Luokka
-{
-private tietotyyppi muuttuja1;
-public tietotyyppi muuttuja2
-{
-get
-{
-return muuttuja1;
-}
-set
-{
-muuttuja1 = arvo;
-}
-}
+  {
+  private tietotyyppi muuttuja1;
+  public tietotyyppi muuttuja2
+  {
+    get
+  {
+    return muuttuja1;
+  }
+   set
+   {
+     muuttuja1 = arvo;
+   }
+ }
 }
 ```
 
