@@ -8,7 +8,8 @@ Saantimääreillä (Accessibility level) vaikutetaan siihen, missä kohdassa ohj
 5. Private - käytettävissä vain luokan sisällä, oletus, jos muuta saantimäärettä ei anneta
 
 # Kenttien suojaaminen
-```class Luokka
+```
+class Luokka
 {
 private tietotyyppi muuttuja1;
 public tietotyyppi muuttuja2
@@ -22,5 +23,6 @@ set
 muuttuja1 = arvo;
 }
 }
-}```
+}
+```
 
