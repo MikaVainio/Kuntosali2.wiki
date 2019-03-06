@@ -15,9 +15,9 @@ class Luokka
   public tietotyyppi muuttuja2
   {
     get
-  {
-    return muuttuja1;
-  }
+    {
+      return muuttuja1;
+    }
    set
    {
      muuttuja1 = arvo;
