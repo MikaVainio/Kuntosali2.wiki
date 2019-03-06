@@ -10,7 +10,7 @@ Saantimääreillä (Accessibility level) vaikutetaan siihen, missä kohdassa ohj
 # Kenttien suojaaminen
 ```c#
 class Luokka
-  {
+{
   private tietotyyppi muuttuja1;
   public tietotyyppi muuttuja2
   {
