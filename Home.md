@@ -6,3 +6,21 @@ Saantimääreillä (Accessibility level) vaikutetaan siihen, missä kohdassa ohj
 3. Internal - käytettävissä luokan sisällä ja sammassa ohjelmassa tai lohdossa
 4. Protected - käytettäissä luokan tai perineen luokan sisällä
 5. Private - käytettävissä vain luokan sisällä, oletus, jos muuta saantimäärettä ei anneta
+
+# Kenttien suojaaminen
+```class Luokka
+{
+private tietotyyppi muuttuja1;
+public tietotyyppi muuttuja2
+{
+get
+{
+return muuttuja1;
+}
+set
+{
+muuttuja1 = arvo;
+}
+}
+}```
+
