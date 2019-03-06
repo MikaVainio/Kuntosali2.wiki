@@ -3,8 +3,8 @@ Saantimääreillä (Accessibility level) vaikutetaan siihen, missä kohdassa ohj
 
 1. Public - käyettävissä kaikkialla 
 2. Protected internal - käytettävissä luokan tai perineen luokan sisällä ja samassa ohjelmassa  tai lohkossa
-3. Internal - käytettävissä luokan sisällä ja sammassa ohjelmassa tai lohdossa
-4. Protected - käytettäissä luokan tai perineen luokan sisällä
+3. Internal - käytettävissä luokan sisällä ja sammassa ohjelmassa tai lohkossa
+4. Protected - käytettävissä luokan tai perineen luokan sisällä
 5. Private - käytettävissä vain luokan sisällä, oletus, jos muuta saantimäärettä ei anneta
 
 # Kenttien suojaaminen
